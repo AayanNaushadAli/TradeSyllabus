@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m1_c4_intro_1",
+        "type": "theory_block",
+        "title": "The Crypto Banks (CEX)",
+        "content": "A Centralized Exchange (CEX) like Binance acts like a traditional stockbroker. They hold your crypto, match your trades using internal order books, and can freeze your account if they want.",
+        "image_asset": "ic_cex_exchange"
+    },
+    {
+        "id": "m1_c4_intro_2",
+        "type": "theory_block",
+        "title": "The Code-Based Market (DEX)",
+        "content": "A Decentralized Exchange (DEX) like Uniswap has no company behind it. It's just smart contracts (code) on the blockchain. You trade directly from your wallet with zero intermediaries or KYC.",
+        "image_asset": "ic_dex_pools"
+    },
+    {
+        "id": "m1_c4_q1",
+        "type": "multiple_choice",
+        "question": "What is the biggest risk of leaving all your trading capital on a Centralized Exchange (CEX)?",
+        "options": [
+            {
+                "id": "A",
+                "text": "The exchange could go bankrupt or get hacked, losing all user funds.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "The transactions are slower.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "You stop earning interest.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "If a CEX fails (like FTX), your funds are gone because they hold the private keys, not you."
+    },
+    {
+        "id": "m1_c4_q2",
+        "type": "multiple_choice",
+        "question": "How does a Decentralized Exchange (DEX) like Uniswap facilitate trades without an order book?",
+        "options": [
+            {
+                "id": "A",
+                "text": "It uses Automated Market Makers (AMMs) and Liquidity Pools provided by other users.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "It connects to the New York Stock Exchange.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "The CEO manually matches buyers and sellers.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "DEXs use math (AMMs) to price assets instantly based on supply and demand in a liquidity pool."
+    },
+    {
+        "id": "m1_c4_q3",
+        "type": "true_false",
+        "question": "To start trading on a DEX, you usually have to submit your ID and wait for approval (KYC).",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "DEXs are permissionless; anyone with a crypto wallet can trade immediately without identity verification."
+    },
+    {
+        "id": "m1_c4_q4",
+        "type": "flashcard",
+        "question": "What is 'Slippage' on a DEX?",
+        "explanation": "The difference between the expected price of a trade and the price when it actually executes, often caused by low liquidity."
+    },
+    {
+        "id": "m1_c4_q5",
+        "type": "multiple_choice",
+        "question": "Why might a day trader choose a CEX over a DEX for high-frequency trading?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Because DEXs are illegal.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Because CEXs typically offer advanced charting, lower latency (faster execution), and limit orders.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Because CEXs never crash.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "While CEXs have custodial risk, they often provide better speed and advanced trading tools needed for rapid-fire execution."
+    }
+]

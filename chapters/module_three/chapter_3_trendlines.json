@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m3_c3_intro_1",
+        "type": "theory_block",
+        "title": "The Invisible Floors and Ceilings",
+        "content": "Price doesn't move randomly. It bounces off invisible horizontal levels called 'Support' (a floor where buyers step in) and 'Resistance' (a ceiling where sellers dump).",
+        "image_asset": "ic_support_resistance"
+    },
+    {
+        "id": "m3_c3_intro_2",
+        "type": "theory_block",
+        "title": "Trendlines",
+        "content": "When a market is moving, the floor starts tilting. By drawing a line connecting the higher-lows in an uptrend, you map out 'The Path of Least Resistance'.",
+        "image_asset": "ic_trendline_draw"
+    },
+    {
+        "id": "m3_c3_q1",
+        "type": "multiple_choice",
+        "question": "What makes a Support or Resistance level 'stronger'?",
+        "options": [
+            {
+                "id": "A",
+                "text": "The color of the line you draw.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "The number of times price has touched it and successfully reversed.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Being on a 1-minute chart.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The more obvious a level is, the more traders are watching it to execute their orders, reinforcing its strength."
+    },
+    {
+        "id": "m3_c3_q2",
+        "type": "true_false",
+        "question": "When a strong Resistance ceiling is finally broken, it often flips and becomes new Support.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": false
+            }
+        ],
+        "explanation": "This is a classic 'Support/Resistance Flip'. Old sellers regret selling, so they buy the re-test, turning the ceiling into a floor."
+    },
+    {
+        "id": "m3_c3_q3",
+        "type": "flashcard",
+        "question": "What is a 'Breakout'?",
+        "explanation": "When price aggressively slices through a known Resistance or Trendline on high volume, indicating a surge of momentum."
+    },
+    {
+        "id": "m3_c3_q4",
+        "type": "multiple_choice",
+        "question": "How many 'touches' or points do you need to confirm a valid diagonal Trendline?",
+        "options": [
+            {
+                "id": "A",
+                "text": "1 point.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "At least 3 points.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "10 points.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Two points make an arbitrary line. A third successful bounce confirms it's a structural trendline respected by algorithms."
+    },
+    {
+        "id": "m3_c3_q5",
+        "type": "multiple_choice",
+        "question": "If an upward trendline abruptly breaks downward, what does it signify?",
+        "options": [
+            {
+                "id": "A",
+                "text": "A shift in momentum, suggesting the bears have taken control and the trend may be over.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "A guarantee that the asset will go to zero.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "An error in the chart data.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "A trendline break is an early warning system that structural momentum is failing."
+    }
+]

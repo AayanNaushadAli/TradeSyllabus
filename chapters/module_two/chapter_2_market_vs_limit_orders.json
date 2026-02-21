@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m2_c2_intro_1",
+        "type": "theory_block",
+        "title": "Speed vs. Price",
+        "content": "A 'Market Order' guarantees execution speed but NOT the price. It aggressively buys/sells right now at whatever the current best available price is.",
+        "image_asset": "ic_market_order"
+    },
+    {
+        "id": "m2_c2_intro_2",
+        "type": "theory_block",
+        "title": "Setting the Trap",
+        "content": "A 'Limit Order' guarantees your price (or better) but NOT the execution. You place it on the book and wait. If the market never hits your price, you never enter the trade.",
+        "image_asset": "ic_limit_order"
+    },
+    {
+        "id": "m2_c2_q1",
+        "type": "true_false",
+        "question": "Using a Market Order guarantees you will get the exact price shown on your screen.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Prices update in milliseconds. In volatile markets, a Market Order can execute significantly worse than what you clicked."
+    },
+    {
+        "id": "m2_c2_q2",
+        "type": "multiple_choice",
+        "question": "What is 'Slippage'?",
+        "options": [
+            {
+                "id": "A",
+                "text": "When your crypto password is stolen.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "When the price drops suddenly and logs you out.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "The difference between the expected price of a trade and the price at which it actually executes.",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Slippage occurs when you place a large Market Order and it 'eats' through the order book, giving you worse and worse prices."
+    },
+    {
+        "id": "m2_c2_q3",
+        "type": "flashcard",
+        "question": "When should you primarily use a Limit Order?",
+        "explanation": "When entering a planned swing trade where precision matters and you want to avoid slippage or taker fees."
+    },
+    {
+        "id": "m2_c2_q4",
+        "type": "multiple_choice",
+        "question": "Why do exchanges charge higher fees for Market Orders than Limit Orders?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Because Market Orders 'take' liquidity away from the order book.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "Because Limit Orders take more computational power.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "Because Market Orders are only for whales.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Exchanges want a healthy, deep order book. Limit Orders provide this liquidity, so they are rewarded with lower fees."
+    },
+    {
+        "id": "m2_c2_q5",
+        "type": "multiple_choice",
+        "question": "What happens if you set a Limit Buy order at $50,000 for Bitcoin, but the price only drops to $50,001 before rocketing up?",
+        "options": [
+            {
+                "id": "A",
+                "text": "The exchange fills the order automatically.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "The order remains open and unfilled until cancelled or hit.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "The exchange charges you a penalty fee.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Limit orders are strict. If your exact price or better is not met, the order simply sits on the book indefinitely."
+    }
+]

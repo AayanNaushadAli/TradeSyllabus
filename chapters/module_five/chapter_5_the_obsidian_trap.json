@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m5_c5_intro_1",
+        "type": "theory_block",
+        "title": "The Grand Illusion",
+        "content": "The 'Obsidian Trap' is when all standard indicators (RSI, Trendlines, Moving Averages) vividly scream 'BUY', but the underlying order flow is setting up a catastrophic drop.",
+        "image_asset": "ic_obsidian_trap"
+    },
+    {
+        "id": "m5_c5_intro_2",
+        "type": "theory_block",
+        "title": "Engineering the Top",
+        "content": "Smart money needs explosive retail buying power to offload their massive, heavy bags at the top of a cycle. They use carefully coordinated breakouts and good news to bait the trap.",
+        "image_asset": "ic_engineering_top"
+    },
+    {
+        "id": "m5_c5_q1",
+        "type": "multiple_choice",
+        "question": "In an 'Obsidian Trap' scenario at the peak of a bull market, what does the price action typically do right before a massive multi-month crash?",
+        "options": [
+            {
+                "id": "A",
+                "text": "It trades quietly in a tiny range for months.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "It rockets upward past the all-time high, breaking major resistance to induce intense retail FOMO, then aggressively reverses.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "It stops moving entirely.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The 'Blow-off Top' is designed to make everyone believe the asset is going to infinity, providing the exact exit liquidity the Whales need to sell."
+    },
+    {
+        "id": "m5_c5_q2",
+        "type": "multiple_choice",
+        "question": "Why do Whales often time their biggest market dumps perfectly with highly anticipated, positive Crypto news events?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Because they just remembered to sell.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Because 'Buy the Rumor, Sell the News'. The good news brings a massive influx of retail buyers, which is the only way a Whale can sell millions of dollars without causing slippage.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Because the news asked them to.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Retail reads the news and buys the 'inevitable' pump. Institutions read the order book and sell their bags into the retail hype."
+    },
+    {
+        "id": "m5_c5_q3",
+        "type": "true_false",
+        "question": "If price breaks a major resistance level, but the 'Displacement' candle immediately closes back under it (a long upper wick), the breakout was likely an engineered trap.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": false
+            }
+        ],
+        "explanation": "This is a classic 'Deviation' or 'Bull Trap'. The breakout failed to hold, meaning it was just a raid on Buy-Side Liquidity."
+    },
+    {
+        "id": "m5_c5_q4",
+        "type": "flashcard",
+        "question": "What is the key difference between a Retail Trader and an Institutional Algorithm?",
+        "explanation": "Retail traders react to what they see on the chart right now (emotion). Algorithms proactively hunt where the money is resting (liquidity)."
+    },
+    {
+        "id": "m5_c5_q5",
+        "type": "multiple_choice",
+        "question": "Congratulations. You survived the University Module. What is the ultimate goal of learning Institutional Order Flow?",
+        "options": [
+            {
+                "id": "A",
+                "text": "To win every single trade forever.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "To stop trading against the Whales, and start trading alongside them by understanding how they manipulate the crowd.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "To invent your own cryptocurrency.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "You cannot beat the massive capital of banks and hedge funds. You must identify their algorithmic footprints and ride their coattails."
+    }
+]

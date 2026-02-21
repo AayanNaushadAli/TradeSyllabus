@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m4_c3_intro_1",
+        "type": "theory_block",
+        "title": "Admitting Defeat",
+        "content": "A Stop-Loss isn't a suggestion, it's a mechanical 'Invalidation Line'. It is the exact price on the chart where your trade idea is proven mathematically wrong.",
+        "image_asset": "ic_stop_loss_shield"
+    },
+    {
+        "id": "m4_c3_intro_2",
+        "type": "theory_block",
+        "title": "Securing the Bag",
+        "content": "As a trade moves into profit, smart traders move their stop-loss up to their entry point (Break-Even) or use a 'Trailing Stop' to lock in gains in case the market suddenly reverses.",
+        "image_asset": "ic_trailing_stop"
+    },
+    {
+        "id": "m4_c3_q1",
+        "type": "multiple_choice",
+        "question": "Where is the correct place to put a Stop-Loss?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Exactly 1% below your entry price, regardless of the chart.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "At a structural invalidation point (e.g., safely just below the previous swing low or support level).",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "You shouldn't use them, just mentally remember when to sell.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Stop-Losses must be based on chart structure. If you just guess a random percentage, the normal noise of the market will chop you out."
+    },
+    {
+        "id": "m4_c3_q2",
+        "type": "true_false",
+        "question": "A 'Mental Stop-Loss' (planning to click sell when it hits a target without placing an actual order) is highly effective for beginners.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Human psychology fails under stress. When price crashes, you will freeze or hope for a bounce. A mechanical order is emotionless."
+    },
+    {
+        "id": "m4_c3_q3",
+        "type": "multiple_choice",
+        "question": "What does it mean to move your stop-loss to 'Break-Even'?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Selling half your crypto.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Moving your stop order to the exact price you bought at, ensuring that even if the trade crashes, you lose $0.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Closing the trading app.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Moving to Break-Even creates a 'Risk-Free Trade', removing all psychological stress from the position."
+    },
+    {
+        "id": "m4_c3_q4",
+        "type": "flashcard",
+        "question": "What is a 'Trailing Stop'?",
+        "explanation": "An automated stop-loss that trails the current price by a fixed percentage or dollar amount. As price goes up, the stop moves up with it, locking in profit."
+    },
+    {
+        "id": "m4_c3_q5",
+        "type": "multiple_choice",
+        "question": "Why is it mathematically dangerous to move your Stop-Loss further down while a trade is going against you?",
+        "options": [
+            {
+                "id": "A",
+                "text": "It destroys your pre-calculated Risk-to-Reward ratio and introduces catastrophic account-blowing risk.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "It makes the exchange angry.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "Because it guarantees a bounce.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Moving a stop-loss down is pure emotional 'Hope'. You are refusing to accept being wrong, which leads to massive liquidations."
+    }
+]

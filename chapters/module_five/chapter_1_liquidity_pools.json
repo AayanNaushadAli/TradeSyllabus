@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m5_c1_intro_1",
+        "type": "theory_block",
+        "title": "Whale Hunting",
+        "content": "Institutions (Whales) move billions of dollars. They cannot just 'buy' at market price, or slippage will ruin them. They need immense 'Liquidity'—people willing to sell to them.",
+        "image_asset": "ic_whale_liquidity"
+    },
+    {
+        "id": "m5_c1_intro_2",
+        "type": "theory_block",
+        "title": "The Stop-Loss Raid",
+        "content": "Where is the most liquidity? Resting Stop-Loss orders sitting just below obvious support levels. Whales will deliberately push the price down to hit your stop-loss, forcing you to sell your coins to them at a discount.",
+        "image_asset": "ic_stop_hunt_chart"
+    },
+    {
+        "id": "m5_c1_q1",
+        "type": "multiple_choice",
+        "question": "In Institutional Order Flow, what is a 'Liquidity Pool'?",
+        "options": [
+            {
+                "id": "A",
+                "text": "A place where retail traders share their profits.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "A dense cluster of resting Stop-Loss and Limit orders at obvious chart levels (like equal highs or equal lows), acting as a magnet for price.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "A decentralized exchange token.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Algorithms are programmed to hunt these pools to fill massive institutional orders without causing slippage."
+    },
+    {
+        "id": "m5_c1_q2",
+        "type": "multiple_choice",
+        "question": "If retail traders buy heavily at a clear Support line and place all their Stop-Losses just underneath it, what is a 'Stop Hunt'?",
+        "options": [
+            {
+                "id": "A",
+                "text": "When the exchange stops trading for maintenance.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "When price wicks violently below support, triggering everyone's sell orders (Stop-Losses), reversing immediately, and rocketing up.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "When traders stop hunting for new coins.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The drop below support engineers the liquidity (forced selling) that institutions need to buy a massive amount of assets cheaply."
+    },
+    {
+        "id": "m5_c1_q3",
+        "type": "true_false",
+        "question": "Institutions view retail traders' Stop-Losses as fuel to fill their own massive orders.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Trading is a zero-sum game. For a whale to buy 1,000 BTC, they need a wave of retail panic to provide 1,000 BTC of sell pressure."
+    },
+    {
+        "id": "m5_c1_q4",
+        "type": "flashcard",
+        "question": "What is 'Buy-Side Liquidity (BSL)'?",
+        "explanation": "Buy Stops resting above resistance levels. When short-sellers get stopped out, they are forced to 'buy' back, providing fuel for whales to sell into."
+    },
+    {
+        "id": "m5_c1_q5",
+        "type": "multiple_choice",
+        "question": "How can an advanced trader capitalize on Liquidity Pools?",
+        "options": [
+            {
+                "id": "A",
+                "text": "By never using a Stop-Loss at all.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "By waiting for the obvious support level to break, watching the panic liquidations (the sweep), and buying the reversal alongside the institutions.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "By trusting standard moving averages.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Advanced traders wait for the 'trap' to trigger, entering the market only after retail liquidity has been engineered and consumed."
+    }
+]

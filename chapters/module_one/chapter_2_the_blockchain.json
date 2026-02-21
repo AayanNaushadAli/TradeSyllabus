@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m1_c2_intro_1",
+        "type": "theory_block",
+        "title": "The Infinite Ledger",
+        "content": "A blockchain is just a database that is shared across a vast network of computers. Every time a trade happens, it's grouped into a 'block' and chained to the previous one forever.",
+        "image_asset": "ic_blockchain_links"
+    },
+    {
+        "id": "m1_c2_intro_2",
+        "type": "theory_block",
+        "title": "Nodes & Miners",
+        "content": "Nodes are computers that keep a copy of the ledger to verify rules. Miners (or validators) do the heavy lifting to process transactions and secure the network, earning crypto in return.",
+        "image_asset": "ic_nodes_miners"
+    },
+    {
+        "id": "m1_c2_q1",
+        "type": "multiple_choice",
+        "question": "What is the primary function of a 'Node' in a blockchain network?",
+        "options": [
+            {
+                "id": "A",
+                "text": "To create new cryptocurrencies out of thin air.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "To maintain a copy of the ledger and verify that transactions follow the rules.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "To act as a central bank for the network.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Nodes continuously audit the network to ensure no one is spending money they don't have."
+    },
+    {
+        "id": "m1_c2_q2",
+        "type": "true_false",
+        "question": "Once a transaction is confirmed and added to the blockchain, the sender can easily reverse or delete it.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Blockchains are immutable; once a trade is settled, it is mathematically secured and cannot be undone."
+    },
+    {
+        "id": "m1_c2_q3",
+        "type": "multiple_choice",
+        "question": "Why does a blockchain need a 'Consensus Algorithm' (like Proof of Work)?",
+        "options": [
+            {
+                "id": "A",
+                "text": "To make transaction fees more expensive.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "To allow a single CEO to make all network decisions.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "To ensure all nodes securely agree on the true state of the ledger without needing a central leader.",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Consensus is how a decentralized network reaches perfect agreement on who owns what without trusting a middleman."
+    },
+    {
+        "id": "m1_c2_q4",
+        "type": "flashcard",
+        "question": "What do 'Miners' actually do?",
+        "explanation": "They bundle pending transactions into new blocks and expend computational power to secure the network, earning block rewards as an incentive."
+    },
+    {
+        "id": "m1_c2_q5",
+        "type": "multiple_choice",
+        "question": "What happens if a malicious actor tries to alter a record in an old block?",
+        "options": [
+            {
+                "id": "A",
+                "text": "The network nodes will reject it because it doesn't match their mathematical proof of the ledger.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "The altered block is accepted if they pay a fee.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "The entire blockchain gets deleted.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The 'chain' structure means changing one block requires recalculating every subsequent block, making fraud practically impossible."
+    }
+]

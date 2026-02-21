@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m2_c4_intro_1",
+        "type": "theory_block",
+        "title": "The Margin Call",
+        "content": "The exchange is not a charity. If your leveraged trade loses money approaching the value of your initial collateral, you get a 'Margin Call'—a warning to add more funds immediately.",
+        "image_asset": "ic_margin_call"
+    },
+    {
+        "id": "m2_c4_intro_2",
+        "type": "theory_block",
+        "title": "The Liquidation Engine",
+        "content": "If you don't add funds, the exchange's Liquidation Engine aggressively market-sells your position. You lose your collateral, and the exchange protects its borrowed funds.",
+        "image_asset": "ic_liquidation_engine"
+    },
+    {
+        "id": "m2_c4_q1",
+        "type": "flashcard",
+        "question": "What is a 'Liquidation Price'?",
+        "explanation": "The exact price point at which your trade's unrealized losses equal your margin, triggering the exchange to forcibly close your position."
+    },
+    {
+        "id": "m2_c4_q2",
+        "type": "multiple_choice",
+        "question": "How do you protect yourself from the Liquidation Engine?",
+        "options": [
+            {
+                "id": "A",
+                "text": "By writing an email to the exchange CEO.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "By using hard Stop-Loss orders placed above your liquidation price.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "By praying the market turns around.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "A Stop-Loss is your personal risk manager. You should close the trade yourself before the exchange engine does it for you."
+    },
+    {
+        "id": "m2_c4_q3",
+        "type": "true_false",
+        "question": "In 'Isolated Margin' mode, getting liquidated means you will also lose whatever other crypto is sitting idly in your wallet.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Isolated Margin restricts the loss strictly to the capital allocated to that specific trade."
+    },
+    {
+        "id": "m2_c4_q4",
+        "type": "multiple_choice",
+        "question": "What happens during a 'Long Squeeze' (Cascading Liquidations)?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Prices slowly rise in an orderly fashion.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "The price drops rapidly, triggering long liquidations. Those forced sells push the price even lower, triggering more liquidations in a chain reaction.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "The exchange halts trading completely.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Cascading liquidations create sudden, violent wicks on the chart as the engine dumps forced market orders into a thin order book."
+    },
+    {
+        "id": "m2_c4_q5",
+        "type": "multiple_choice",
+        "question": "If you are trading highly volatile altcoins, why is 50x leverage a mathematically terrible idea?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Because a tiny 2% price manipulation (a wick) will instantly hit your liquidation price, wiping you out.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "Because the fees will cost more than the altcoin.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "Because altcoins don't support margin.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "High volatility plus high leverage means extreme noise can instantly bankrupt your trade without the overall trend even changing."
+    }
+]

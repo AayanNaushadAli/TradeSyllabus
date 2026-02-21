@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m3_c1_intro_1",
+        "type": "theory_block",
+        "title": "The Japanese Candlestick",
+        "content": "Traders don't use simple line charts. We use Candlesticks. Each candle represents a specific slice of time (e.g., 5 minutes or 1 day) and tells a story of the battle between buyers and sellers.",
+        "image_asset": "ic_candlestick_intro"
+    },
+    {
+        "id": "m3_c1_intro_2",
+        "type": "theory_block",
+        "title": "OHLC and the Wick",
+        "content": "The fat 'Body' shows the Open and Close prices. The thin 'Wicks' (or shadows) show the highest and lowest points the price reached during that time slice.",
+        "image_asset": "ic_ohlc_anatomy"
+    },
+    {
+        "id": "m3_c1_q1",
+        "type": "multiple_choice",
+        "question": "If a candlestick is Green (or White in traditional charts), what does it signify?",
+        "options": [
+            {
+                "id": "A",
+                "text": "The market is broken.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Buyers won the time period; the Close price was higher than the Open price.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Volume is decreasing.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "A green or bullish candle indicates upward momentum during that specific timeframe."
+    },
+    {
+        "id": "m3_c1_q2",
+        "type": "true_false",
+        "question": "The top of the upper wick represents the final price when the candle closed.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "The top wick is just the High. The horizontal edge of the candle Body represents the final Close price."
+    },
+    {
+        "id": "m3_c1_q3",
+        "type": "flashcard",
+        "question": "What story does a long lower wick tell?",
+        "explanation": "Sellers aggressively pushed the price down, but buyers stepped in with immense pressure to push the price all the way back up before the close."
+    },
+    {
+        "id": "m3_c1_q4",
+        "type": "multiple_choice",
+        "question": "What does OHLC stand for?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Over Bought, High, Low, Correction.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Open, High, Low, Close.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Order, Hold, Leverage, Call.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "OHLC are the four critical data points every candlestick prints to describe price action over a timeframe."
+    },
+    {
+        "id": "m3_c1_q5",
+        "type": "multiple_choice",
+        "question": "If you are looking at a 1-Hour chart, what does a single candlestick represent?",
+        "options": [
+            {
+                "id": "A",
+                "text": "One hour of trading activity.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "One transaction from a 'whale'.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "One hour until the exchange closes.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Timeframes are fractal. A 1-Hour candle tells the story of 60 minutes of trading, and contains four 15-minute candles inside it."
+    }
+]

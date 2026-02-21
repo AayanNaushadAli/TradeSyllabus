@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m2_c3_intro_1",
+        "type": "theory_block",
+        "title": "Borrowing Power",
+        "content": "Margin trading allows you to borrow capital from the exchange. If you have $100 and use 10x leverage, you can trade as if you have $1,000.",
+        "image_asset": "ic_leverage_up"
+    },
+    {
+        "id": "m2_c3_intro_2",
+        "type": "theory_block",
+        "title": "The Double-Edged Sword",
+        "content": "Leverage multiplies both profits AND losses. A 10% move in the right direction doubles your money. A 10% move in the wrong direction wipes you out completely.",
+        "image_asset": "ic_double_edge_sword"
+    },
+    {
+        "id": "m2_c3_q1",
+        "type": "multiple_choice",
+        "question": "What is 'Initial Margin'?",
+        "options": [
+            {
+                "id": "A",
+                "text": "The profit you make on a trade.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "The amount of your own collateral required to open a leveraged position.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "The fee paid to miners.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Initial margin is your skin in the game; the collateral the exchange holds to ensure you can cover potential losses."
+    },
+    {
+        "id": "m2_c3_q2",
+        "type": "multiple_choice",
+        "question": "If you open a $1,000 position with 20x leverage (using $50 margin), what happens if the asset's price drops by 5%?",
+        "options": [
+            {
+                "id": "A",
+                "text": "You lose $5.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "You lose your entire $50 margin (100% loss).",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "The exchange lends you more money.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "5% of $1,000 is $50. Because your original margin was only $50, the loss consumes your entire equity."
+    },
+    {
+        "id": "m2_c3_q3",
+        "type": "true_false",
+        "question": "Using higher leverage gives you a better mathematical edge in the market.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Leverage does not improve your strategy, it only magnifies its results. It simply accelerates how fast you win or lose."
+    },
+    {
+        "id": "m2_c3_q4",
+        "type": "flashcard",
+        "question": "What is the difference between 'Cross Margin' and 'Isolated Margin'?",
+        "explanation": "Isolated confines risk to a single trade's margin. Cross allows an open loser to drain your entire account balance to stay alive."
+    },
+    {
+        "id": "m2_c3_q5",
+        "type": "multiple_choice",
+        "question": "Why do crypto exchanges aggressively advertise high leverage (e.g., 50x, 100x) to retail traders?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Because they want users to get rich quickly.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Because larger position sizes generate massive trading fees, and most retail traders will get liquidated anyway.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Because regulators demand it.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "High leverage is incredibly profitable for exchanges through trading fees and liquidation penalties. It's a trap for the uneducated."
+    }
+]

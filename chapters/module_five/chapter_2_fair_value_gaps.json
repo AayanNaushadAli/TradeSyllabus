@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m5_c2_intro_1",
+        "type": "theory_block",
+        "title": "The Imbalance",
+        "content": "Price delivery is usually a tug-of-war between buyers and sellers. But when an institution slams a massive order into the market, one side completely overwhelms the other, leaving a 'Gap'.",
+        "image_asset": "ic_fvg_imbalance"
+    },
+    {
+        "id": "m5_c2_intro_2",
+        "type": "theory_block",
+        "title": "The Hidden Magnet",
+        "content": "A Fair Value Gap (FVG) is a 3-candle pattern where rapid price movement leaves zero overlap between the 1st and 3rd candle wicks. The market often acts like a magnet, eventually returning to 'fill' this gap.",
+        "image_asset": "ic_fvg_magnet"
+    },
+    {
+        "id": "m5_c2_q1",
+        "type": "multiple_choice",
+        "question": "What specifically causes a Fair Value Gap (FVG)?",
+        "options": [
+            {
+                "id": "A",
+                "text": "A period of very low trading volume.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "A sudden, extremely aggressive injection of buying or selling volume that overwhelms the order book, moving price too fast for both sides to transact efficiently.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "A glitch in the exchange's matching engine.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "FVGs are the direct footprints of institutional algorithms rapidly acquiring or dumping assets, bypassing regular retail pricing."
+    },
+    {
+        "id": "m5_c2_q2",
+        "type": "true_false",
+        "question": "An FVG is officially 'filled' and becomes invalid as soon as the price touches the very edge of the gap.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Often, price will trade deep into the 50% median of the FVG before reversing, though sometimes a touch is enough. It is fully filled when the price action completely covers the empty space."
+    },
+    {
+        "id": "m5_c2_q3",
+        "type": "flashcard",
+        "question": "Why does price stubbornly return to fill an old FVG?",
+        "explanation": "Because it represents an area of 'inefficient pricing'. Algorithms are programmed to return to these unbalanced zones to rebalance the order book before continuing the trend."
+    },
+    {
+        "id": "m5_c2_q4",
+        "type": "multiple_choice",
+        "question": "If you spot a massive bullish (green) FVG below the current price, how might an institutional trader use it?",
+        "options": [
+            {
+                "id": "A",
+                "text": "They assume the market is crashing and short the asset.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "They mark it as a high-probability 'Point of Interest' (POI) to place buy limit orders, expecting a bounce when price dips back down to fill the gap.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "They report it to regulators.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "A bullish FVG acts like a powerful magnet for a 're-test', often providing the perfect, low-risk entry for a long position."
+    },
+    {
+        "id": "m5_c2_q5",
+        "type": "multiple_choice",
+        "question": "How many candles are required to confirm the existence of a Fair Value Gap?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Exactly three consecutive candles.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "One massive candle.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "Five minutes worth of candles.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The gap exists specifically because the wick of Candle 1 and the wick of Candle 3 fail to overlap around the massive body of Candle 2."
+    }
+]

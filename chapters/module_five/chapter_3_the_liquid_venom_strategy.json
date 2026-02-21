@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m5_c3_intro_1",
+        "type": "theory_block",
+        "title": "The Master Setup",
+        "content": "The 'Liquid Venom' strategy combines two advanced concepts: A Liquidity Sweep followed immediately by the creation of a Fair Value Gap (FVG) in the opposite direction.",
+        "image_asset": "ic_liquid_venom_setup"
+    },
+    {
+        "id": "m5_c3_intro_2",
+        "type": "theory_block",
+        "title": "The Shift in Structure",
+        "content": "First, whales engineer a fake breakdown to trigger retail stop-losses (The Sweep). Then, they violently reverse the price, leaving an FVG (The Shift). Your entry is when price retraces to fill that gap.",
+        "image_asset": "ic_market_structure_shift"
+    },
+    {
+        "id": "m5_c3_q1",
+        "type": "multiple_choice",
+        "question": "In the Liquid Venom entry model, what happens immediately *after* the Liquidity Sweep (hunting stop-losses)?",
+        "options": [
+            {
+                "id": "A",
+                "text": "The market goes sideways for hours.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "A 'Market Structure Shift' occurs, characterized by a violent, high-volume reversal that creates a Fair Value Gap.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "The exchange halts trading.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The violent displacement away from the sweep proves that smart money has absorbed the liquidity and is now driving the true trend."
+    },
+    {
+        "id": "m5_c3_q2",
+        "type": "true_false",
+        "question": "You should blindly buy any old FVG you see on a chart, regardless of context.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "An FVG is only high-probability if it was formed *specifically* after a raid on a major Liquidity Pool. Context makes the setup lethal."
+    },
+    {
+        "id": "m5_c3_q3",
+        "type": "multiple_choice",
+        "question": "When trading this strategy, where is the optimal, low-risk place to enter your trade?",
+        "options": [
+            {
+                "id": "A",
+                "text": "By market-buying the exact bottom of the sweep wick.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "By waiting patiently for the violent displacement, and placing a Limit Order inside the new Fair Value Gap when price inevitably retraces to fill it.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "By waiting three days.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The retracement into the FVG provides an entry incredibly close to your Stop-Loss line, creating massive Risk-to-Reward potential."
+    },
+    {
+        "id": "m5_c3_q4",
+        "type": "flashcard",
+        "question": "Where does a professional place their Stop-Loss when trading the Liquid Venom setup?",
+        "explanation": "Safely tucked just underneath the lowest wick of the initial Liquidity Sweep. If price goes below that, the entire hypothesis was wrong."
+    },
+    {
+        "id": "m5_c3_q5",
+        "type": "multiple_choice",
+        "question": "Why is the 'Displacement' (the violent move creating the FVG) mandatory for this setup?",
+        "options": [
+            {
+                "id": "A",
+                "text": "It looks pretty on the chart.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Because it proves institutional sponsorship. Without aggressive volume breaking market structure, the 'sweep' might just be a continuation of the trend.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Because it causes minor slippage.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "A slow, grinding reversal is not institutional. You need to see the algorithm stepping on the gas pedal, leaving an imbalance behind."
+    }
+]

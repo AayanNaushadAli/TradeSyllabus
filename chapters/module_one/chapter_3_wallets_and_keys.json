@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m1_c3_intro_1",
+        "type": "theory_block",
+        "title": "Your Keys, Your Crypto",
+        "content": "Unlike a bank account, your crypto lives on the blockchain. A 'Wallet' doesn't hold coins, it holds the cryptographic 'Keys' that prove you own them. If you lose your keys, you lose your crypto.",
+        "image_asset": "ic_wallet_keys"
+    },
+    {
+        "id": "m1_c3_intro_2",
+        "type": "theory_block",
+        "title": "The Master Password",
+        "content": "Your 'Seed Phrase' is a string of 12-24 words that acts as a master recovery password for all your keys. Write it down and never share it online.",
+        "image_asset": "ic_seed_phrase"
+    },
+    {
+        "id": "m1_c3_q1",
+        "type": "multiple_choice",
+        "question": "What is the primary difference between a Hot Wallet and a Cold Wallet?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Hot Wallets are connected to the internet; Cold Wallets are offline hardware devices.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "Cold Wallets hold Ethereum, Hot Wallets hold Bitcoin.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "Hot Wallets charge higher transaction fees.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Cold storage keeps your private keys completely isolated from internet hackers, making it the safest option for large amounts of capital."
+    },
+    {
+        "id": "m1_c3_q2",
+        "type": "multiple_choice",
+        "question": "If you forget the password to your non-custodial wallet (like MetaMask), who can you contact to reset it?",
+        "options": [
+            {
+                "id": "A",
+                "text": "MetaMask customer support.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "The cryptocurrency's founder.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "No one. You must use your recovery Seed Phrase.",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Self-custody means you are your own bank; there is no 'Forgot Password' button in pure decentralized crypto."
+    },
+    {
+        "id": "m1_c3_q3",
+        "type": "true_false",
+        "question": "A hardware wallet physically stores your Bitcoin inside the device.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Your Bitcoin lives on the blockchain. The hardware device only stores the private keys required to authorize transactions."
+    },
+    {
+        "id": "m1_c3_q4",
+        "type": "flashcard",
+        "question": "What is a 'Public Key'?",
+        "explanation": "It's like your bank account number. You share it with others so they know where to send you crypto."
+    },
+    {
+        "id": "m1_c3_q5",
+        "type": "multiple_choice",
+        "question": "What does 'Not your keys, not your coins' mean?",
+        "options": [
+            {
+                "id": "A",
+                "text": "You must use a physical key to turn on your computer.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "If you leave your funds on a centralized exchange, you are trusting them with your money; you don't actually control it.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Crypto is an illusion.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Centralized exchanges hold the private keys. If they go bankrupt, your funds can be frozen forever."
+    }
+]

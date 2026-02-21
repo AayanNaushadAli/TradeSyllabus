@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m2_c1_intro_1",
+        "type": "theory_block",
+        "title": "The Auction House",
+        "content": "Every exchange is just a digital auction. The 'Order Book' is a live ledger showing everyone waiting to buy (Bids) and everyone waiting to sell (Asks).",
+        "image_asset": "ic_auction_house"
+    },
+    {
+        "id": "m2_c1_intro_2",
+        "type": "theory_block",
+        "title": "Bids, Asks, and the Spread",
+        "content": "Buyers want to pay as little as possible. Sellers want to charge as much as possible. The gap between the highest Bid and the lowest Ask is called the 'Spread'.",
+        "image_asset": "ic_order_book_spread"
+    },
+    {
+        "id": "m2_c1_q1",
+        "type": "multiple_choice",
+        "question": "If you look at an Order Book, what does a massive cluster of Bids (buy orders) at a specific price indicate?",
+        "options": [
+            {
+                "id": "A",
+                "text": "It means the price is guaranteed to drop.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "It indicates heavy 'Support'—a lot of demand waiting to catch the price if it falls.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "It means the exchange is broken.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Accumulated buy orders act like a floor or 'Support', making it harder for the price to drop below that level."
+    },
+    {
+        "id": "m2_c1_q2",
+        "type": "multiple_choice",
+        "question": "Who provides liquidity to the market?",
+        "options": [
+            {
+                "id": "A",
+                "text": "'Makers', who place Limit Orders that sit on the order book waiting to be filled.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "'Takers', who buy instantly at the current price.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "Only the exchange CEO.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Market Makers 'make' the market by providing the inventory (limit orders) that other people 'take'. Exchanges reward them with lower fees."
+    },
+    {
+        "id": "m2_c1_q3",
+        "type": "true_false",
+        "question": "A coin with low trading volume will usually have a very narrow (small) Spread.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Low liquidity means fewer buyers and sellers, which creates a wider spread and makes trading more expensive."
+    },
+    {
+        "id": "m2_c1_q4",
+        "type": "flashcard",
+        "question": "What happens when you 'cross the spread'?",
+        "explanation": "You get impatient and use a Market Order, immediately paying the asking price (or selling at the bid price), usually resulting in worse pricing."
+    },
+    {
+        "id": "m2_c1_q5",
+        "type": "multiple_choice",
+        "question": "What is an 'Ask'?",
+        "options": [
+            {
+                "id": "A",
+                "text": "A request for a loan from the exchange.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "An order placed by a seller specifying the lowest price they are willing to accept.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "A question you post in the trading chatroom.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The 'Ask' array (usually in red) is the list of sellers waiting for buyers to meet their price."
+    }
+]

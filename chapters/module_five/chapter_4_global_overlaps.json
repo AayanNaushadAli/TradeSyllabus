@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m5_c4_intro_1",
+        "type": "theory_block",
+        "title": "Algorithmic Timing",
+        "content": "The market doesn't move randomly throughout the day. Algorithms are programmed to inject volatility at very specific times, usually tied to global banking hours.",
+        "image_asset": "ic_algo_clock"
+    },
+    {
+        "id": "m5_c4_intro_2",
+        "type": "theory_block",
+        "title": "The Golden Window",
+        "content": "The most powerful moves in crypto and forex occur during the 'London / New York Overlap' (8:00 AM - 11:00 AM EST). This is when European and American institutions are acting simultaneously.",
+        "image_asset": "ic_global_overlap"
+    },
+    {
+        "id": "m5_c4_q1",
+        "type": "multiple_choice",
+        "question": "Why is the Asian Session (Tokyo/Sydney) often notoriously difficult to trade?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Because the internet is slower there.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Because it is typically a lower-volume, 'consolidation' phase that builds up liquidity (tight ranges) rather than creating massive expanding trends.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Because they don't trade Bitcoin.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The Asian session often merely accumulates the liquidity pools that the London and New York sessions will later violently sweep."
+    },
+    {
+        "id": "m5_c4_q2",
+        "type": "true_false",
+        "question": "Crypto trades 24/7, which means all times of day present an equal mathematical edge for high-frequency day traders.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "While the casino never closes, the 'Whales' (banks and hedge funds) operate on standard business hours. The highest probability setups occur when they are at their desks."
+    },
+    {
+        "id": "m5_c4_q3",
+        "type": "flashcard",
+        "question": "What is the 'AM Session Killzone' in New York?",
+        "explanation": "Typically 8:30 AM to 11:00 AM EST. This window perfectly captures major economic news releases and the massive volatility of the U.S. stock market open."
+    },
+    {
+        "id": "m5_c4_q4",
+        "type": "multiple_choice",
+        "question": "What behavior is commonly seen during the 'London Open' (approx 3:00 AM EST)?",
+        "options": [
+            {
+                "id": "A",
+                "text": "The market always goes perfectly sideways for three hours.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "A 'Judas Swing'. An initial fake-out move designed to sweep the Asian session liquidity before reversing into the true trend for the day.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "A massive drop in volume.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "London session algos are infamous for engineering a false breakout to trap early retail traders before reversing the opposite way."
+    },
+    {
+        "id": "m5_c4_q5",
+        "type": "multiple_choice",
+        "question": "If you are trading strictly based on Institutional Order Flow logic, when is the best time to close your charts and walk away?",
+        "options": [
+            {
+                "id": "A",
+                "text": "During the 'Lunch Hour' dead zone (approx 12:00 PM - 1:15 PM EST) when institutional volume vanishes and price action becomes unpredictable chop.",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "Right when the New York Stock Exchange bell rings.",
+                "is_correct": false
+            },
+            {
+                "id": "C",
+                "text": "You should never walk away from the charts.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Overtrading during low-probability, low-volume windows (like NY lunch or late Friday afternoon) is how profitable traders lose their morning gains."
+    }
+]

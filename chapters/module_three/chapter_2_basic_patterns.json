@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m3_c2_intro_1",
+        "type": "theory_block",
+        "title": "Footprints of the Market",
+        "content": "Single candles or combinations of candles leave 'footprints' that hint at what the crowd will do next. These are called Candlestick Patterns.",
+        "image_asset": "ic_pattern_footprints"
+    },
+    {
+        "id": "m3_c2_intro_2",
+        "type": "theory_block",
+        "title": "Reversal vs Continuation",
+        "content": "Some patterns, like the Hammer or Engulfing candle, signal that a trend is about to reverse violently. Others suggest the trend is just taking a breather.",
+        "image_asset": "ic_reversal_continuation"
+    },
+    {
+        "id": "m3_c2_q1",
+        "type": "multiple_choice",
+        "question": "What is a 'Doji' candlestick?",
+        "options": [
+            {
+                "id": "A",
+                "text": "A massive green candle with no wicks.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "A candle where the Open and Close are exactly the same, making it look like a cross.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "A gap in the chart data.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "A Doji represents perfect market indecision; buyers and sellers fought hard, but nobody won."
+    },
+    {
+        "id": "m3_c2_q2",
+        "type": "true_false",
+        "question": "A 'Bullish Engulfing' pattern at the absolute top of a massive run-up is a strong signal to keep buying.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Context matters. A bullish engulfing is a reversal signal, meaning it is most powerful when found at the BOTTOM of a downtrend, not the top."
+    },
+    {
+        "id": "m3_c2_q3",
+        "type": "flashcard",
+        "question": "What does a 'Hammer' candlestick look like?",
+        "explanation": "A small body at the top with a very long lower wick, indicating that a sudden drop was aggressively bought up by bulls."
+    },
+    {
+        "id": "m3_c2_q4",
+        "type": "multiple_choice",
+        "question": "What story does a 'Bearish Engulfing' pattern tell?",
+        "options": [
+            {
+                "id": "A",
+                "text": "A small red candle is followed by a massive green candle that covers the previous body.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "A green candle is followed by a large red candle that completely eclipses (engulfs) the previous green body, signaling a shift to seller control.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "It means the market is closed.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "The large red candle proves that sellers have completely overwhelmed the remaining buyers, often preceding a sharp drop."
+    },
+    {
+        "id": "m3_c2_q5",
+        "type": "multiple_choice",
+        "question": "Why do traders use candlestick patterns?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Because they guarantee you will never lose a trade.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Because they provide visual probabilities of shifts in market psychology and momentum.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "Because the SEC requires it.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Patterns aren't magic crystals. They are statistical representations of human psychology (fear and greed) acting out on a chart."
+    }
+]

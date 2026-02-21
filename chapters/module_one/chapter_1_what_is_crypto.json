@@ -1,0 +1,92 @@
+[
+    {
+        "id": "m1_c1_intro_1",
+        "type": "theory_block",
+        "title": "Welcome to the Wild West",
+        "content": "Traditional money is controlled by banks and governments. They can freeze your account or print endless money, reducing your purchasing power. Crypto fixes this through 'Decentralization'.",
+        "image_asset": "ic_bank_vs_crypto"
+    },
+    {
+        "id": "m1_c1_intro_2",
+        "type": "theory_block",
+        "title": "The Public Ledger",
+        "content": "Instead of a bank keeping private records, crypto uses a 'Blockchain'—a public, digital ledger shared across thousands of computers (nodes). Everyone verifies the transactions.",
+        "image_asset": "ic_blockchain_nodes"
+    },
+    {
+        "id": "m1_c1_q1",
+        "type": "multiple_choice",
+        "question": "Who controls the supply and rules of a truly decentralized cryptocurrency?",
+        "options": [
+            {
+                "id": "A",
+                "text": "The project's CEO.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "A global network of computers (nodes).",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "The Federal Reserve.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "In trading, decentralization means no single entity can manipulate the supply or freeze the network at will."
+    },
+    {
+        "id": "m1_c1_q2",
+        "type": "true_false",
+        "question": "A 'Public Ledger' means every transaction ever made is visible to anyone on the network.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": true
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Transparency is the bedrock of crypto trading; you can verify the flow of assets without trusting a third-party bank."
+    },
+    {
+        "id": "m1_c1_q3",
+        "type": "flashcard",
+        "question": "What does 'P2P' stand for in a crypto context?",
+        "explanation": "Peer-to-Peer; trading directly with another participant without needing a central intermediary like a bank."
+    },
+    {
+        "id": "m1_c1_q4",
+        "type": "multiple_choice",
+        "question": "Why is 'Censorship Resistance' critical for a crypto trader?",
+        "options": [
+            {
+                "id": "A",
+                "text": "It makes trades happen instantly.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "It prevents external authorities from blocking your access to funds.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "It eliminates the need for any risk management.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Censorship resistance ensures that as a trader, you retain full ownership and control over your capital at all times."
+    },
+    {
+        "id": "m1_c1_q5",
+        "type": "flashcard",
+        "question": "What is 'Digital Scarcity'?",
+        "explanation": "A limited supply enforced by code (e.g., Bitcoin's 21 million cap), which prevents the devaluation caused by infinite printing."
+    }
+]

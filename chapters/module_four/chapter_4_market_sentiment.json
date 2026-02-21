@@ -1,0 +1,109 @@
+[
+    {
+        "id": "m4_c4_intro_1",
+        "type": "theory_block",
+        "title": "Trading the Crowd",
+        "content": "The market is a mechanism that transfers wealth from the impatient to the patient. Prices are driven entirely by human emotion: extreme Fear and extreme Greed.",
+        "image_asset": "ic_fear_greed_meter"
+    },
+    {
+        "id": "m4_c4_intro_2",
+        "type": "theory_block",
+        "title": "Contrarian Thinking",
+        "content": "When your taxi driver is bragging about buying crypto, it's usually time to sell (Extreme Greed). When the news says Bitcoin is dead and everyone is panicking, it's usually time to buy (Extreme Fear).",
+        "image_asset": "ic_contrarian_brain"
+    },
+    {
+        "id": "m4_c4_q1",
+        "type": "multiple_choice",
+        "question": "What is FOMO?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Financial Order Market Optimization.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Fear Of Missing Out. The emotional panic-buying that happens when a price is already rocketing upwards.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "A type of moving average indicator.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "FOMO causes retail traders to market-buy the exact top of a pump, providing exit liquidity for the smart money."
+    },
+    {
+        "id": "m4_c4_q2",
+        "type": "true_false",
+        "question": "A reading of 'Extreme Greed' on the Crypto Fear & Greed Index means it is the safest time to buy.",
+        "options": [
+            {
+                "id": "A",
+                "text": "True",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "False",
+                "is_correct": true
+            }
+        ],
+        "explanation": "Extreme Greed indicates the market is overextended and a brutal correction/dump is highly probable."
+    },
+    {
+        "id": "m4_c4_q3",
+        "type": "multiple_choice",
+        "question": "What is FUD?",
+        "options": [
+            {
+                "id": "A",
+                "text": "Funded User Demographics.",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "Fear, Uncertainty, and Doubt. Negative news meant to manipulate retail into panic selling.",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "A decentralized wallet protocol.",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Institutions often spread FUD through media to crash the price so they can buy massive amounts of crypto at a discount."
+    },
+    {
+        "id": "m4_c4_q4",
+        "type": "flashcard",
+        "question": "If you feel a desperate, anxious urge to enter a trade immediately because you feel 'left behind', what should you do?",
+        "explanation": "Close the app. Step away. You are trading on emotion (FOMO), which statistically leads to massive losses."
+    },
+    {
+        "id": "m4_c4_q5",
+        "type": "multiple_choice",
+        "question": "Warren Buffett famously summarized market sentiment with this contrarian quote:",
+        "options": [
+            {
+                "id": "A",
+                "text": "'Trend is your friend until the end.'",
+                "is_correct": false
+            },
+            {
+                "id": "B",
+                "text": "'Be fearful when others are greedy, and greedy when others are fearful.'",
+                "is_correct": true
+            },
+            {
+                "id": "C",
+                "text": "'Buy high, sell higher.'",
+                "is_correct": false
+            }
+        ],
+        "explanation": "Contrarian traders make the most money by betting against the herd at the absolute extremes of market cycles."
+    }
+]
